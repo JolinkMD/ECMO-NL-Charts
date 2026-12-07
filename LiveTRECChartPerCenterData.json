@@ -1,11 +1,11 @@
 [
    {
       "y":"Amsterdam UMC (🇳🇱)",
-      "x":85
+      "x":88
    },
    {
       "y":"UMC Groningen (🇳🇱)",
-      "x":47
+      "x":49
    },
    {
       "y":"Erasmus MC (🇳🇱)",
@@ -17,7 +17,7 @@
    },
    {
       "y":"Leiden UMC (🇳🇱)",
-      "x":40
+      "x":41
    },
    {
       "y":"UMC Utrecht (🇳🇱)",
@@ -41,7 +41,7 @@
    },
    {
       "y":"Hôpital Erasme (🇧🇪)",
-      "x":42
+      "x":43
    },
    {
       "y":"University Hospital Leuven Medical (🇧🇪)",
@@ -49,15 +49,15 @@
    },
    {
       "y":"University Hospital Leuven Surgical (🇧🇪)",
-      "x":49
+      "x":53
    },
    {
       "y":"C.H.U. de Charleroi (🇧🇪)",
-      "x":16
+      "x":17
    },
    {
       "y":"Karolinska Institutet (🇸🇪)",
-      "x":39
+      "x":41
    },
    {
       "y":"MedUni Wien (🇦🇹)",
@@ -66,6 +66,6 @@
    ,
    {
       "y":"Kepler Universitätsklinikum (🇦🇹)",
-      "x":2
+      "x":3
    }
 ]
