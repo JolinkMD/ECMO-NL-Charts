@@ -1,15 +1,15 @@
 [
    {
       "y":"Amsterdam UMC (🇳🇱)",
-      "x":88
+      "x":92
    },
    {
       "y":"UMC Groningen (🇳🇱)",
-      "x":49
+      "x":52
    },
    {
       "y":"Erasmus MC (🇳🇱)",
-      "x":16
+      "x":17
    },
    {
       "y":"Maastricht UMC (🇳🇱)",
@@ -21,11 +21,11 @@
    },
    {
       "y":"UMC Utrecht (🇳🇱)",
-      "x":29
+      "x":35
    },
    {
       "y":"St. Antonius Ziekenhuis (🇳🇱)",
-      "x":45
+      "x":48
    },
    {
       "y":"Medisch Spectrum Twente (🇳🇱)",
@@ -33,11 +33,11 @@
    },
    {
       "y":"Radboud UMC (🇳🇱)",
-      "x":6
+      "x":10
    },
    {
       "y":"Amphia Breda (🇳🇱)",
-      "x":1
+      "x":2
    },
    {
       "y":"Hôpital Erasme (🇧🇪)",
@@ -45,11 +45,11 @@
    },
    {
       "y":"University Hospital Leuven Medical (🇧🇪)",
-      "x":28
+      "x":30
    },
    {
       "y":"University Hospital Leuven Surgical (🇧🇪)",
-      "x":53
+      "x":54
    },
    {
       "y":"C.H.U. de Charleroi (🇧🇪)",
@@ -57,11 +57,11 @@
    },
    {
       "y":"Karolinska Institutet (🇸🇪)",
-      "x":41
+      "x":44
    },
    {
       "y":"MedUni Wien (🇦🇹)",
-      "x":7
+      "x":8
    }
    ,
    {
